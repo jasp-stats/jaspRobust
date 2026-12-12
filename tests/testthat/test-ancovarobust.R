@@ -39,24 +39,13 @@ test_that("Robust ANCOVA (trimmed means) main table matches", {
   set.seed(1)
   results <- jaspTools::runAnalysis("AncovaRobust", "debug.csv", options)
 
-  table <- results[["results"]][["ancovaRobustTable"]][["data"]]
-  jaspTools::expect_equal_tables(table, list(-0.429027548643857, 1.19160659701138, 0.197333889, 28, 19, 0.207377004136249,
-                                             0.295323904506083, 1.29108926966631, 0.381289524183761, -0.334023763648355,
-                                             1.07654360943883, 0.678039819, 35, 25, 0.160881045013004, 0.258158427865385,
-                                             1.43810886193043, 0.371259922895238, -0.313353019183238, 0.88873727563623,
-                                             1.281209304, 42, 30, 0.205171788939185, 0.223339563750743, 1.28813777279324,
-                                             0.287692128226496, -0.591772256204538, 0.69583135571223, 1.800714959,
-                                             42, 32, 0.828932797134438, 0.239210500177242, 0.217505292264742,
-                                             0.0520295497538462, -1.04568493748888, 0.754565858188882, 3.491491238,
-                                             20, 14, 0.650968217010081, 0.316483173488053, 0.459928210545117,
-                                             -0.14555953965))
+  snapshotTableNode <- results[["results"]][["ancovaRobustTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "robust-ancova-trimmed-means-main-ancova-robust")
 
-  table <- results[["results"]][["descriptivesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table, list(0, 0.8649064354161, -0.18943073975, -0.2223981035, 58, "contNormal",
-                                             0.568333486814063, 0, 1.4728222018503, 1.79220918169444, 1.6961274775,
-                                             58, "contGamma", 1.22469792658697, 1, 0.7927275718572, -0.332608387307692,
-                                             -0.405769511, 42, "contNormal", 0.58496035543894, 1, 1.2583327140888,
-                                             1.72278395003846, 1.641466777, 42, "contGamma", 0.794984474988436))
+  snapshotTableNode <- results[["results"]][["descriptivesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "robust-ancova-trimmed-means-main-descriptives")
 })
 
 # ---- Robust ANCOVA, bootstrap --------------------------------------------
@@ -70,19 +59,12 @@ test_that("Robust ANCOVA (bootstrap) main table matches", {
   options$trimProportion  <- 0.2
   options$bootstrapSamples <- 199
 
-  set.seed(1)
+  localRobustFixtureSeed(1)
   results <- jaspTools::runAnalysis("AncovaRobust", "debug.csv", options)
 
-  table <- results[["results"]][["ancovaRobustTable"]][["data"]]
-  jaspTools::expect_equal_tables(table, list(-0.521452546614296, 1.28403159498182, 0.197333889, 28, 19, 0.190954773869347,
-                                             1.29108926966631, 0.381289524183761, -0.41787522738979, 1.16039507318027,
-                                             0.678039819, 35, 25, 0.120603015075377, 1.43810886193043, 0.371259922895238,
-                                             -0.395009194609794, 0.970393451062785, 1.281209304, 42, 30,
-                                             0.165829145728643, 1.28813777279324, 0.287692128226496, -0.679185834411559,
-                                             0.783244933919251, 1.800714959, 42, 32, 0.829145728643216, 0.217505292264742,
-                                             0.0520295497538462, -1.11298097438002, 0.82186189508002, 3.491491238,
-                                             20, 14, 0.678391959798995, -0.459928210545117, -0.14555953965
-  ))
+  snapshotTableNode <- results[["results"]][["ancovaRobustTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "robust-ancova-bootstrap-main")
 })
 
 # ---- Robust ANCOVA descriptives plot --------------------------------------
@@ -131,10 +113,7 @@ test_that("Robust ANCOVA descriptives use only the rows the model uses", {
   set.seed(1)
   results <- jaspTools::runAnalysis("AncovaRobust", dataset, options)
 
-  table <- results[["results"]][["descriptivesTable"]][["data"]]
-  jaspTools::expect_equal_tables(table,
-    list("A", 1.03782, 6.81111111111111, 6.4, 15, "y", 0.789092305542683,
-         "A", 1.63086, 9.6, 9.8, 15, "x", 0.977021713459547,
-         "B", 1.03782, 7.95555555555556, 8.1, 15, "y", 0.6007931265855,
-         "B", 1.4826, 9.77777777777778, 9.8, 15, "x", 0.906694677438463))
+  snapshotTableNode <- results[["results"]][["descriptivesTable"]]
+  table <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "robust-ancova-descriptives-use-only-the-rows-the-model-uses")
 })

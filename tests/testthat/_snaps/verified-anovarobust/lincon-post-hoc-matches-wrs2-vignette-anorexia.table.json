@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLower": -3.037085237968435,
+      "ciUpper": 8.962085237968425,
+      "contrast_A": "CBT",
+      "contrast_B": "Cont",
+      "estimate": 2.9624999999999955,
+      "p_hochberg": 0.2220064780453299
+    },
+    {
+      "ciLower": -12.334902956261203,
+      "ciUpper": 0.11672113807938356,
+      "contrast_A": "CBT",
+      "contrast_B": "FT",
+      "estimate": -6.109090909090909,
+      "p_hochberg": 0.038853677995663194
+    },
+    {
+      "ciLower": -16.082545966515596,
+      "ciUpper": -2.0606358516662118,
+      "contrast_A": "Cont",
+      "contrast_B": "FT",
+      "estimate": -9.071590909090904,
+      "p_hochberg": 0.008796368858426273
+    }
+  ],
+  "footnotes": [],
+  "name": "postHocContainer_Treat",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_hochberg",
+        "title": "p<sub>Hochberg<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - Treat"
+}

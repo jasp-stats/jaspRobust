@@ -1,0 +1,141 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Wilcox, R. (2012). Introduction to Robust Estimation and Hypothesis Testing (3rd ed.). Elsevier."
+  ],
+  "data": [
+    {
+      "ciLower": -0.5214525466142954,
+      "ciUpper": 1.2840315949818168,
+      "covariate": 0.197333889,
+      "n1": 28,
+      "n2": 19,
+      "p": 0.19095477386934673,
+      "se": null,
+      "test": 1.2910892696663079,
+      "trDiff": 0.3812895241837607
+    },
+    {
+      "ciLower": -0.4178752273897895,
+      "ciUpper": 1.1603950731802657,
+      "covariate": 0.678039819,
+      "n1": 35,
+      "n2": 25,
+      "p": 0.12060301507537688,
+      "se": null,
+      "test": 1.4381088619304283,
+      "trDiff": 0.37125992289523807
+    },
+    {
+      "ciLower": -0.39500919460979356,
+      "ciUpper": 0.970393451062785,
+      "covariate": 1.281209304,
+      "n1": 42,
+      "n2": 30,
+      "p": 0.1658291457286432,
+      "se": null,
+      "test": 1.2881377727932366,
+      "trDiff": 0.2876921282264957
+    },
+    {
+      "ciLower": -0.6791858344115584,
+      "ciUpper": 0.7832449339192509,
+      "covariate": 1.800714959,
+      "n1": 42,
+      "n2": 32,
+      "p": 0.8291457286432161,
+      "se": null,
+      "test": 0.21750529226474183,
+      "trDiff": 0.05202954975384616
+    },
+    {
+      "ciLower": -1.1129809743800192,
+      "ciUpper": 0.8218618950800194,
+      "covariate": 3.491491238,
+      "n1": 20,
+      "n2": 14,
+      "p": 0.678391959798995,
+      "se": null,
+      "test": -0.4599282105451164,
+      "trDiff": -0.14555953964999996
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Bootstrap ANCOVA with trimmed means (20% trimming, 199 bootstrap samples)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Group 1: 0; Group 2: 1"
+    }
+  ],
+  "name": "ancovaRobustTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "covariate",
+        "title": "Covariate Value",
+        "type": "number"
+      },
+      {
+        "name": "n1",
+        "title": "n (Group 1)",
+        "type": "integer"
+      },
+      {
+        "name": "n2",
+        "title": "n (Group 2)",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "trDiff",
+        "title": "Δ Trimmed Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "SE",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Statistic",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust ANCOVA"
+}

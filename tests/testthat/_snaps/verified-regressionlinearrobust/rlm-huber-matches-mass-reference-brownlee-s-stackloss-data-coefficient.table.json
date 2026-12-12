@@ -1,0 +1,79 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "estimate": -41.02653105223289,
+      "pval": 2.8737805255427395e-05,
+      "se": 9.807347196400569,
+      "term": "(Intercept)",
+      "tval": -4.183244483002518
+    },
+    {
+      "estimate": 0.8293738688877149,
+      "pval": 8.670880085293573e-14,
+      "se": 0.11118034601573136,
+      "term": "Air.Flow",
+      "tval": 7.459716565105522
+    },
+    {
+      "estimate": 0.9261081840890716,
+      "pval": 0.002270559736402237,
+      "se": 0.30340809530679713,
+      "term": "Water.Temp",
+      "tval": 3.052351596461587
+    },
+    {
+      "estimate": -0.12784916031159738,
+      "pval": 0.32109382049442853,
+      "se": 0.12885258512702616,
+      "term": "Acid.Conc.",
+      "tval": -0.9922126140159347
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Method: Huber M-estimation. P-values computed via Wald test."
+    }
+  ],
+  "name": "coefficientTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "term",
+        "title": "Term",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Estimate",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "se",
+        "title": "Std. Error",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "tval",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust Regression Coefficients"
+}

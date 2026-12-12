@@ -1,0 +1,62 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Wilcox, R. (2012). Introduction to Robust Estimation and Hypothesis Testing (3rd ed.). Elsevier."
+  ],
+  "data": [
+    {
+      "effsize": 0.2469672688890776,
+      "p": 0.3969849246231156,
+      "test": 0.9937662032633453,
+      "varExplained": 0.060992831902529965
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Percentile t-bootstrap one-way ANOVA for trimmed means (20% trimming, 199 bootstrap samples)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "ξ denotes the explanatory measure of effect size."
+    }
+  ],
+  "name": "anovaRobustTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Statistic",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effsize",
+        "title": "ξ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "varExplained",
+        "title": "Var. Explained",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust ANOVA"
+}

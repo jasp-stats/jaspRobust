@@ -1,0 +1,57 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "cor": 0.13791840302277197,
+      "pval": 0.9140043855842592,
+      "stat": 1.3784959989817063,
+      "var1": "contNormal",
+      "var2": "contcor1"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Alternative hypothesis: less."
+    }
+  ],
+  "name": "correlationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "var2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "cor",
+        "title": "r",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stat",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Winsorized Correlation"
+}

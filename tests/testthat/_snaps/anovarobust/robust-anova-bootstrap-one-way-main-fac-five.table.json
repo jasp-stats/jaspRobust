@@ -1,0 +1,131 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLower": -0.6419588225,
+      "ciUpper": 0.9075399455,
+      "contrast_A": "1",
+      "contrast_B": "2",
+      "estimate": -0.0043122626666666775,
+      "p_hochberg": 0.9045226130653266
+    },
+    {
+      "ciLower": -1.2897543708333332,
+      "ciUpper": 0.35670625200000006,
+      "contrast_A": "1",
+      "contrast_B": "3",
+      "estimate": -0.48246449425,
+      "p_hochberg": 0.1507537688442211
+    },
+    {
+      "ciLower": -0.8027115067499999,
+      "ciUpper": 0.9435292027500001,
+      "contrast_A": "1",
+      "contrast_B": "4",
+      "estimate": -0.011878500916666646,
+      "p_hochberg": 0.9849246231155779
+    },
+    {
+      "ciLower": -1.26692523,
+      "ciUpper": 0.7673820424166667,
+      "contrast_A": "1",
+      "contrast_B": "5",
+      "estimate": -0.27550904525,
+      "p_hochberg": 0.4221105527638191
+    },
+    {
+      "ciLower": -1.3070295966666667,
+      "ciUpper": 0.2738854095,
+      "contrast_A": "2",
+      "contrast_B": "3",
+      "estimate": -0.4781522315833333,
+      "p_hochberg": 0.08040201005025126
+    },
+    {
+      "ciLower": -0.9758939723333332,
+      "ciUpper": 0.6900944725833333,
+      "contrast_A": "2",
+      "contrast_B": "4",
+      "estimate": -0.007566238249999968,
+      "p_hochberg": 0.9949748743718593
+    },
+    {
+      "ciLower": -1.0606698144166669,
+      "ciUpper": 0.6609241848333334,
+      "contrast_A": "2",
+      "contrast_B": "5",
+      "estimate": -0.2711967825833333,
+      "p_hochberg": 0.36180904522613067
+    },
+    {
+      "ciLower": -0.2674155581666667,
+      "ciUpper": 1.4007095812500001,
+      "contrast_A": "3",
+      "contrast_B": "4",
+      "estimate": 0.47058599333333334,
+      "p_hochberg": 0.11055276381909551
+    },
+    {
+      "ciLower": -0.5452868264166667,
+      "ciUpper": 1.0786685916666667,
+      "contrast_A": "3",
+      "contrast_B": "5",
+      "estimate": 0.206955449,
+      "p_hochberg": 0.48241206030150763
+    },
+    {
+      "ciLower": -1.13965573125,
+      "ciUpper": 0.83219886425,
+      "contrast_A": "4",
+      "contrast_B": "5",
+      "estimate": -0.2636305443333333,
+      "p_hochberg": 0.31155778894472363
+    }
+  ],
+  "footnotes": [],
+  "name": "postHocContainer_facFive",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_hochberg",
+        "title": "p<sub>Hochberg<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - facFive"
+}

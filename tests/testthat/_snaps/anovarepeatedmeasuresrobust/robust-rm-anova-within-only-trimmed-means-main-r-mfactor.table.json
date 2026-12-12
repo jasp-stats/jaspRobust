@@ -1,0 +1,102 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLower": -0.6406379468244054,
+      "ciUpper": 0.08804492185773882,
+      "contrast_A": "L1",
+      "contrast_B": "L2",
+      "p": 0.06663441984543628,
+      "p_bonferroni": 0.19990325953630883,
+      "p_hochberg": 0.14543789533317097,
+      "p_holm": 0.19990325953630883,
+      "psihat": -0.2762965124833333
+    },
+    {
+      "ciLower": -0.6714842188307826,
+      "ciUpper": 0.09965520053078258,
+      "contrast_A": "L1",
+      "contrast_B": "L3",
+      "p": 0.07271894766658549,
+      "p_bonferroni": 0.21815684299975646,
+      "p_hochberg": 0.14543789533317097,
+      "p_holm": 0.19990325953630883,
+      "psihat": -0.28591450915
+    },
+    {
+      "ciLower": -0.2306056136443649,
+      "ciUpper": 0.18555970084436493,
+      "contrast_A": "L2",
+      "contrast_B": "L3",
+      "p": 0.7906139009858735,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.7906139009858735,
+      "p_holm": 0.7906139009858735,
+      "psihat": -0.02252295639999999
+    }
+  ],
+  "footnotes": [],
+  "name": "rmRobustPostHocContainer_RMfactor",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "psihat",
+        "title": "Δ Trimmed Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_hochberg",
+        "title": "p<sub>Hochberg<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_holm",
+        "title": "p<sub>Holm<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - RMfactor"
+}

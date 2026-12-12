@@ -36,19 +36,11 @@ test_that("rlm Huber matches MASS reference (Brownlee's stackloss data)", {
   set.seed(1)
   results <- jaspTools::runAnalysis("RegressionLinearRobust", "stackloss.csv", options)
 
-  coefTable <- results[["results"]][["coefficientTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = coefTable,
-    "ref"  = list(-41.0265310522329, 2.87378052554289e-05, 9.80734719640061,
-                  "(Intercept)", -4.18324448300251, 0.829373868887716,
-                  8.67088008529427e-14, 0.111180346015732, "Air.Flow",
-                  7.45971656510551, 0.926108184089072, 0.00227055973640233,
-                  0.303408095306798, "Water.Temp", 3.05235159646158,
-                  -0.127849160311598, 0.32109382049443, 0.128852585127027,
-                  "Acid.Conc.", -0.992212614015932))
+  snapshotTableNode <- results[["results"]][["coefficientTable"]]
+  coefTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "rlm-huber-matches-mass-reference-brownlee-s-stackloss-data-coefficient")
 
-  summaryTable <- results[["results"]][["modelSummaryTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = summaryTable,
-    "ref"  = list("<unicode>", 3, 21, 2.44071379481485))
+  snapshotTableNode <- results[["results"]][["modelSummaryTable"]]
+  summaryTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "rlm-huber-matches-mass-reference-brownlee-s-stackloss-data-model-summary")
 })

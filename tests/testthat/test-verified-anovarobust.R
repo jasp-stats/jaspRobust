@@ -9,7 +9,6 @@ context("Robust ANOVA -- Verification project")
   options <- list()
   options$dependent       <- ""
   options$fixedFactors    <- list()
-  options$covariates      <- list()
   options$robustMethod    <- "trimmedMeans"
   options$trimProportion  <- 0.2
   options$bootstrapSamples <- 599
@@ -42,14 +41,12 @@ test_that("t1way matches WRS2 vignette (anorexia weight change)", {
   options$dependent <- "Wdiff"
   options$fixedFactors <- "Treat"
 
-  set.seed(1)
+  localRobustFixtureSeed(1)
   results <- jaspTools::runAnalysis("AnovaRobust", "anorexia.csv", options)
 
-  resultTable <- results[["results"]][["anovaRobustTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list(2, 24.8896887474554, 0.549121012084309, 0.0096225417585577,
-                  5.6286168389342))
+  snapshotTableNode <- results[["results"]][["anovaRobustTable"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "t1way-matches-wrs2-vignette-anorexia-weight-change")
 })
 
 # WRS2 vignette: lincon(Wdiff ~ Treat, data = anorexia)
@@ -59,20 +56,15 @@ test_that("lincon post hoc matches WRS2 vignette (anorexia)", {
   options <- .initVerifiedAnovaRobustOptions()
   options$dependent <- "Wdiff"
   options$fixedFactors <- "Treat"
-  options$postHocTerms <- list(list(components = "Treat"))
+  options$postHocTerms <- "Treat"
   options$postHocCi <- TRUE
 
   set.seed(1)
   results <- jaspTools::runAnalysis("AnovaRobust", "anorexia.csv", options)
 
-  resultTable <- results[["results"]][["postHocContainer"]][["collection"]][["postHocContainer_Treat"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list(-3.03708523796843, 8.96208523796843, "CBT", "Cont", 2.9625,
-                  0.22200647804533, -12.3349029562612, 0.116721138079384, "CBT",
-                  "FT", -6.10909090909091, 0.0388536779956632, -16.0825459665156,
-                  -2.06063585166621, "Cont", "FT", -9.0715909090909,
-                  0.00879636885842627))
+  snapshotTableNode <- results[["results"]][["postHocContainer"]][["collection"]][["postHocContainer_Treat"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "lincon-post-hoc-matches-wrs2-vignette-anorexia")
 })
 
 # WRS2 vignette: med1way(Wdiff ~ Treat, data = anorexia) with set.seed(123)
@@ -86,10 +78,9 @@ test_that("med1way matches WRS2 vignette (anorexia, seed=123)", {
   set.seed(123)
   results <- jaspTools::runAnalysis("AnovaRobust", "anorexia.csv", options)
 
-  resultTable <- results[["results"]][["anovaRobustTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list(2.83981653079319, 0.008, 4.57084062661611))
+  snapshotTableNode <- results[["results"]][["anovaRobustTable"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "med1way-matches-wrs2-vignette-anorexia-seed-123")
 })
 
 # WRS2 vignette: t2way(attractiveness ~ gender*alcohol, data = goggles)
@@ -102,10 +93,7 @@ test_that("t2way matches WRS2 vignette (beer goggles)", {
   set.seed(1)
   results <- jaspTools::runAnalysis("AnovaRobust", "goggles.csv", options)
 
-  resultTable <- results[["results"]][["anovaRobustTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list("gender", 0.209, 1.66666666666667, "alcohol", 0.001,
-                  48.2845014074818, "gender <unicode> alcohol", 0.001,
-                  26.2571844932613))
+  snapshotTableNode <- results[["results"]][["anovaRobustTable"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "t2way-matches-wrs2-vignette-beer-goggles")
 })

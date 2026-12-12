@@ -1,0 +1,84 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLower": -7.471915362130639,
+      "ciUpper": 2.1385820287973067,
+      "contrast_A": "Time1",
+      "contrast_B": "Time2",
+      "p": 0.1458841713227237,
+      "p_hochberg": 0.43765251396817106,
+      "psihat": -2.6666666666666665
+    },
+    {
+      "ciLower": -3.172647470100188,
+      "ciUpper": 1.172647470100188,
+      "contrast_A": "Time1",
+      "contrast_B": "Time3",
+      "p": 0.22085341004696635,
+      "p_hochberg": 0.4417068200939327,
+      "psihat": -1
+    },
+    {
+      "ciLower": -2.5782582477223084,
+      "ciUpper": 3.5782582477223084,
+      "contrast_A": "Time2",
+      "contrast_B": "Time3",
+      "p": 0.655827851330351,
+      "p_hochberg": 0.655827851330351,
+      "psihat": 0.5
+    }
+  ],
+  "footnotes": [],
+  "name": "rmRobustPostHocContainer_time",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "psihat",
+        "title": "Δ Trimmed Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_hochberg",
+        "title": "p<sub>Hochberg<\/sub>",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - time"
+}

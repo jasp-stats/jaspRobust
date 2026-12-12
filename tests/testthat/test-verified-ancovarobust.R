@@ -40,19 +40,7 @@ test_that("ancova matches WRS2 vignette (Electric Company data, JASP defaults)",
   set.seed(1)
   results <- jaspTools::runAnalysis("AncovaRobust", "electric.csv", options)
 
-  resultTable <- results[["results"]][["ancovaRobustTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list(-23.0435158196117, 3.76769164378747, 11.5, 22, 21,
-                  0.0579448813817118, 4.84080866342892, 1.99097150042803,
-                  -9.6379120879121, -14.3629838198003, -0.0860161801996835,
-                  50.3, 41, 24, 0.00959023697497385, 2.64270409343806,
-                  2.73375290784115, -7.22450000000001, -7.92010479255551,
-                  1.65288257033329, 78.8, 73, 66, 0.0902238554039705,
-                  1.82800458750654, 1.71422497105736, -3.13361111111111,
-                  -8.5998407757692, -0.597190263367111, 99.6, 65, 62,
-                  0.00346036736118238, 1.5216129815006, 3.02213215546646,
-                  -4.59851551956815, -6.83901775510173, -0.47727854119456,
-                  113.9, 48, 43, 0.00354242333666832, 1.18813702128762,
-                  3.07889417012163, -3.65814814814814))
+  snapshotTableNode <- results[["results"]][["ancovaRobustTable"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "ancova-matches-wrs2-vignette-electric-company-data-jasp-defaults")
 })

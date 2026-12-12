@@ -1,0 +1,97 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "facFive": "1",
+      "mad": 0.9396690222885,
+      "mean": -0.404761084,
+      "median": -0.6449013935,
+      "n": 20,
+      "winsorSd": 0.6011193101355692
+    },
+    {
+      "facFive": "2",
+      "mad": 0.7720385997638999,
+      "mean": -0.4004488213333333,
+      "median": -0.45232853949999996,
+      "n": 20,
+      "winsorSd": 0.43817245213187556
+    },
+    {
+      "facFive": "3",
+      "mad": 0.8905697647601999,
+      "mean": 0.07770341025,
+      "median": 0.100563719,
+      "n": 20,
+      "winsorSd": 0.5884138414457905
+    },
+    {
+      "facFive": "4",
+      "mad": 0.7166765840870999,
+      "mean": -0.39288258308333335,
+      "median": -0.405936197,
+      "n": 20,
+      "winsorSd": 0.49869100683733225
+    },
+    {
+      "facFive": "5",
+      "mad": 0.8534667412593,
+      "mean": -0.12925203875000002,
+      "median": -0.115966126,
+      "n": 20,
+      "winsorSd": 0.5500508173259804
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Trimmed Mean and Winsorized SD use 20% trimming."
+    }
+  ],
+  "name": "descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "facFive",
+        "title": "facFive",
+        "type": "string"
+      },
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Trimmed Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "winsorSd",
+        "title": "Winsorized SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mad",
+        "title": "MAD",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

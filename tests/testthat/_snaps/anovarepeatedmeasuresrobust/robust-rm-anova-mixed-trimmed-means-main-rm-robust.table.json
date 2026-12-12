@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Wilcox, R. (2012). Introduction to Robust Estimation and Hypothesis Testing (3rd ed.). Elsevier."
+  ],
+  "data": [
+    {
+      "df1": 1,
+      "df2": 57.9336483503635,
+      "effect": "facGender",
+      "p": 0.89459940359633,
+      "test": 0.017707544537975448
+    },
+    {
+      "df1": 2,
+      "df2": 51.20475388340027,
+      "effect": "RMfactor",
+      "p": 0.11162884622190239,
+      "test": 2.2891998585405493
+    },
+    {
+      "df1": 2,
+      "df2": 51.20475388340027,
+      "effect": "facGender ✻ RMfactor",
+      "p": 0.048402904571463234,
+      "test": 3.2145541465109475
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Trimmed means (20% trimming)."
+    }
+  ],
+  "name": "rmRobustTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Statistic",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df1",
+        "title": "df1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df2",
+        "title": "df2",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust Repeated Measures ANOVA"
+}

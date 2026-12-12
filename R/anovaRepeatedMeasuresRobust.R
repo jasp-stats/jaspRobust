@@ -23,6 +23,8 @@
                     "trimProportion", "bootstrapSamples")
 
 AnovaRepeatedMeasuresInternal <- function(jaspResults, dataset, options) {
+  # A single-variable control returns an empty string when no between-subjects factor is set.
+  options$betweenSubjectFactors <- Filter(nzchar, options$betweenSubjectFactors)
   ready <- all(options$repeatedMeasuresCells != "")
 
   # Convert wide to long format
@@ -57,7 +59,6 @@ AnovaRepeatedMeasuresRobustInternal <- AnovaRepeatedMeasuresInternal
 
   rm.vars    <- unlist(options$repeatedMeasuresCells)
   bs.factors <- unlist(options$betweenSubjectFactors)
-  bs.factors <- bs.factors[nzchar(bs.factors)]
   rm.factors <- options$repeatedMeasuresFactors
 
   # Workaround: preloadData currently does not pass the wide-format columns into

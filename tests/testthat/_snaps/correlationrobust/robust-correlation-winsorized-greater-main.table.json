@@ -1,0 +1,85 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "cor": "0.153",
+      "n": 100,
+      "pval": 0.06558635850776451,
+      "stat": 1.5311342756749762,
+      "var1": "contNormal",
+      "var2": "contcor1"
+    },
+    {
+      "cor": "0.005",
+      "n": 100,
+      "pval": 0.47994278657112865,
+      "stat": 0.05051498736209956,
+      "var1": "contNormal",
+      "var2": "contcor2"
+    },
+    {
+      "cor": "0.669 ***",
+      "n": 100,
+      "pval": 9.49684775264359e-13,
+      "stat": 8.905525742210346,
+      "var1": "contcor1",
+      "var2": "contcor2"
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "* p < .05, ** p < .01, *** p < .001"
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Alternative hypothesis: greater."
+    }
+  ],
+  "name": "correlationTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "var1",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "var2",
+        "title": "",
+        "type": "string"
+      },
+      {
+        "name": "cor",
+        "title": "r",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "stat",
+        "title": "t",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "pval",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Winsorized Correlation"
+}

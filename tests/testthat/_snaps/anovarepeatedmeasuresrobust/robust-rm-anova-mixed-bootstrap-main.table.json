@@ -1,0 +1,57 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Wilcox, R. (2012). Introduction to Robust Estimation and Hypothesis Testing (3rd ed.). Elsevier."
+  ],
+  "data": [
+    {
+      "effect": "facGender",
+      "p": 0.9396984924623115,
+      "test": 0.009972745074665525
+    },
+    {
+      "effect": "RMfactor",
+      "p": 0.3065326633165829,
+      "test": -0.2676775924742268
+    },
+    {
+      "effect": "facGender ✻ RMfactor",
+      "p": 0.09045226130653261,
+      "test": -0.591308697087234
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Bootstrap with trimmed means (20% trimming, 199 bootstrap samples)."
+    }
+  ],
+  "name": "rmRobustTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Statistic",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust Repeated Measures ANOVA"
+}

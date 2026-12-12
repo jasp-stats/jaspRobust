@@ -1,0 +1,57 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Wilcox, R. (2012). Introduction to Robust Estimation and Hypothesis Testing (3rd ed.). Elsevier."
+  ],
+  "data": [
+    {
+      "effect": "gender",
+      "p": 0.209,
+      "test": 1.6666666666666643
+    },
+    {
+      "effect": "alcohol",
+      "p": 0.001,
+      "test": 48.28450140748184
+    },
+    {
+      "effect": "gender ✻ alcohol",
+      "p": 0.001,
+      "test": 26.257184493261278
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Two-way ANOVA for trimmed means (20% trimming)."
+    }
+  ],
+  "name": "anovaRobustTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Statistic",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust ANOVA"
+}

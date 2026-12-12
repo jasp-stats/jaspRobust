@@ -1,0 +1,80 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "mad": 0.9382150060751999,
+      "mean": -0.24990434471666667,
+      "median": -0.38335354,
+      "n": 100,
+      "variable": "contNormal",
+      "winsorSd": 0.5649659895614656
+    },
+    {
+      "mad": 1.3904477575464,
+      "mean": 1.72587557315,
+      "median": 1.6961274775000001,
+      "n": 100,
+      "variable": "contGamma",
+      "winsorSd": 0.838930241377002
+    },
+    {
+      "mad": 1.2122742046673998,
+      "mean": 0.010542049300000005,
+      "median": 0.003635444,
+      "n": 100,
+      "variable": "contcor1",
+      "winsorSd": 0.7081770144423375
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Trimmed Mean and Winsorized SD use 20% trimming."
+    }
+  ],
+  "name": "descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Trimmed Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "winsorSd",
+        "title": "Winsorized SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mad",
+        "title": "MAD",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

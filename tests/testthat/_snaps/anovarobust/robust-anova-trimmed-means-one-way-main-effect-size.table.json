@@ -1,0 +1,123 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLower": -1.3214944307173226,
+      "ciUpper": 0.6274121659022994,
+      "level1": "1",
+      "level2": "2",
+      "xi": -0.004605097619093102
+    },
+    {
+      "ciLower": -1.865829551081078,
+      "ciUpper": 0.34408991843635867,
+      "level1": "1",
+      "level2": "3",
+      "xi": -0.5152274491398392
+    },
+    {
+      "ciLower": -1.2623506742991735,
+      "ciUpper": 0.5715791181051987,
+      "level1": "1",
+      "level2": "4",
+      "xi": -0.012685140149874142
+    },
+    {
+      "ciLower": -1.682712148991053,
+      "ciUpper": 0.4737167731571294,
+      "level1": "1",
+      "level2": "5",
+      "xi": -0.2942181741679741
+    },
+    {
+      "ciLower": -2.2499756238592132,
+      "ciUpper": 0.12655476180683498,
+      "level1": "2",
+      "level2": "3",
+      "xi": -0.7005117601358759
+    },
+    {
+      "ciLower": -0.9880972370797464,
+      "ciUpper": 0.6707117701764699,
+      "level1": "2",
+      "level2": "4",
+      "xi": -0.011084835590046036
+    },
+    {
+      "ciLower": -1.653821109940346,
+      "ciUpper": 0.2834679196475424,
+      "level1": "2",
+      "level2": "5",
+      "xi": -0.3973139158664112
+    },
+    {
+      "ciLower": -0.13010209877784124,
+      "ciUpper": 1.6838482589898858,
+      "level1": "3",
+      "level2": "4",
+      "xi": 0.5133935757726642
+    },
+    {
+      "ciLower": -0.3741211608284337,
+      "ciUpper": 1.3443656838716402,
+      "level1": "3",
+      "level2": "5",
+      "xi": 0.2257814713845228
+    },
+    {
+      "ciLower": -1.4956867745951774,
+      "ciUpper": 0.47488636968986725,
+      "level1": "4",
+      "level2": "5",
+      "xi": -0.33935832182459347
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "ξ is the Algina-Keselman-Penfield robust standardised mean difference (WRS2::akp.effect)."
+    }
+  ],
+  "name": "effectSizeTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "level1",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "level2",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "xi",
+        "title": "ξ",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust Effect Sizes"
+}

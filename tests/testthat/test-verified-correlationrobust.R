@@ -32,11 +32,7 @@ test_that("wincor matches WRS2 winall vignette (hangover alcoholic Time1-3)", {
   results <- jaspTools::runAnalysis("CorrelationRobust",
                                     "hangover_wide_alcoholic.csv", options)
 
-  resultTable <- results[["results"]][["correlationTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list(0.265117416144604, 0.270461662732368, 1.16654129231958,
-                  "Time1", "Time2", 0.487514658260004, 0.0393489034506629,
-                  2.36893191968689, "Time1", "Time3", 0.679058863551443,
-                  0.00284493293739208, 3.92462368937991, "Time2", "Time3"))
+  snapshotTableNode <- results[["results"]][["correlationTable"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "wincor-matches-wrs2-winall-vignette-hangover-alcoholic-time1-3")
 })

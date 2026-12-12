@@ -48,10 +48,9 @@ test_that("rmanova matches WRS2 vignette (hangover control)", {
   results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresRobust",
                                     "hangover_wide_control.csv", options)
 
-  resultTable <- results[["results"]][["rmRobustTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list(2, 22, "time", 0.0902553622330652, 2.68830532855875))
+  snapshotTableNode <- results[["results"]][["rmRobustTable"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "rmanova-matches-wrs2-vignette-hangover-control")
 })
 
 # WRS2 vignette: rmmcp(symptoms ~ time, blocks=id) on hangover controls.
@@ -63,21 +62,15 @@ test_that("rmmcp post hoc matches WRS2 vignette (hangover control)", {
     list(name = "time", levels = c("Time1", "Time2", "Time3"))
   )
   options$repeatedMeasuresCells <- c("Time1", "Time2", "Time3")
-  options$postHocTerms <- list(list(components = "time"))
+  options$postHocTerms <- "time"
 
   set.seed(1)
   results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresRobust",
                                     "hangover_wide_control.csv", options)
 
-  resultTable <- results[["results"]][["rmRobustPostHocContainer"]][["collection"]][["rmRobustPostHocContainer_time"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list(-7.47191536213064, 2.13858202879731, "Time1", "Time2",
-                  0.145884171322724, 0.437652513968171, -2.66666666666667,
-                  -3.17264747010019, 1.17264747010019, "Time1", "Time3",
-                  0.220853410046966, 0.441706820093933, -1, -2.57825824772231,
-                  3.57825824772231, "Time2", "Time3", 0.655827851330351,
-                  0.655827851330351, 0.5))
+  snapshotTableNode <- results[["results"]][["rmRobustPostHocContainer"]][["collection"]][["rmRobustPostHocContainer_time"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "rmmcp-post-hoc-matches-wrs2-vignette-hangover-control")
 })
 
 # WRS2 vignette: bwtrim(symptoms ~ group*time, id=id, data=hangover).
@@ -95,11 +88,7 @@ test_that("bwtrim matches WRS2 vignette (hangover mixed design)", {
   results <- jaspTools::runAnalysis("AnovaRepeatedMeasuresRobust",
                                     "hangover_wide.csv", options)
 
-  resultTable <- results[["results"]][["rmRobustTable"]][["data"]]
-  jaspTools::expect_equal_tables(
-    "test" = resultTable,
-    "ref"  = list(1, 14.4847059170794, "group", 0.0217511542976931,
-                  6.60867348372618, 2, 15.417298401099, "time",
-                  0.0290102658679592, 4.49312155031112, 2, 15.417298401099,
-                  "group <unicode> time", 0.57899539851255, 0.566295774040394))
+  snapshotTableNode <- results[["results"]][["rmRobustTable"]]
+  resultTable <- snapshotTableNode[["data"]]
+  jaspTools::expect_snapshot_table(snapshotTableNode, "bwtrim-matches-wrs2-vignette-hangover-mixed-design")
 })

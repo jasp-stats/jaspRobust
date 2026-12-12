@@ -1,0 +1,98 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "contBinom": "0",
+      "mad": 0.8649064354160999,
+      "mean": -0.18943073975,
+      "median": -0.2223981035,
+      "n": 58,
+      "variable": "contNormal",
+      "winsorSd": 0.5683334868140634
+    },
+    {
+      "contBinom": "0",
+      "mad": 1.4728222018503,
+      "mean": 1.7922091816944445,
+      "median": 1.6961274775000001,
+      "n": 58,
+      "variable": "contGamma",
+      "winsorSd": 1.2246979265869655
+    },
+    {
+      "contBinom": "1",
+      "mad": 0.7927275718571999,
+      "mean": -0.3326083873076923,
+      "median": -0.405769511,
+      "n": 42,
+      "variable": "contNormal",
+      "winsorSd": 0.5849603554389403
+    },
+    {
+      "contBinom": "1",
+      "mad": 1.2583327140888,
+      "mean": 1.7227839500384616,
+      "median": 1.641466777,
+      "n": 42,
+      "variable": "contGamma",
+      "winsorSd": 0.7949844749884359
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Trimmed Mean and Winsorized SD use 20% trimming."
+    }
+  ],
+  "name": "descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contBinom",
+        "title": "contBinom",
+        "type": "string"
+      },
+      {
+        "name": "variable",
+        "title": "Variable",
+        "type": "string"
+      },
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Trimmed Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "winsorSd",
+        "title": "Winsorized SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mad",
+        "title": "MAD",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}

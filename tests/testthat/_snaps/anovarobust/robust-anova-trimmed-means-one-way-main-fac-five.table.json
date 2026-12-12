@@ -1,0 +1,178 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "ciLower": -0.8815247110011075,
+      "ciUpper": 0.872900185667774,
+      "contrast_A": "1",
+      "contrast_B": "2",
+      "estimate": -0.0043122626666666775,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -1.4663142736723411,
+      "ciUpper": 0.5013852851723413,
+      "contrast_A": "1",
+      "contrast_B": "3",
+      "estimate": -0.48246449425,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -0.9281228658697364,
+      "ciUpper": 0.9043658640364031,
+      "contrast_A": "1",
+      "contrast_B": "4",
+      "estimate": -0.011878500916666646,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -1.229133867742264,
+      "ciUpper": 0.6781157772422641,
+      "contrast_A": "1",
+      "contrast_B": "5",
+      "estimate": -0.27550904525,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -1.3424253169960223,
+      "ciUpper": 0.38612085382935557,
+      "contrast_A": "2",
+      "contrast_B": "3",
+      "estimate": -0.4781522315833333,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -0.7851120383021895,
+      "ciUpper": 0.7699795618021896,
+      "contrast_A": "2",
+      "contrast_B": "4",
+      "estimate": -0.007566238249999968,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -1.0973231801822025,
+      "ciUpper": 0.5549296150155361,
+      "contrast_A": "2",
+      "contrast_B": "5",
+      "estimate": -0.2711967825833333,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -0.43366099785510476,
+      "ciUpper": 1.3748329845217715,
+      "contrast_A": "3",
+      "contrast_B": "4",
+      "estimate": 0.47058599333333334,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -0.7354765132236316,
+      "ciUpper": 1.1493874112236315,
+      "contrast_A": "3",
+      "contrast_B": "5",
+      "estimate": 0.206955449,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    },
+    {
+      "ciLower": -1.1327217886924004,
+      "ciUpper": 0.6054607000257338,
+      "contrast_A": "4",
+      "contrast_B": "5",
+      "estimate": -0.2636305443333333,
+      "p_bonferroni": 1,
+      "p_hochberg": 0.9879594412386796,
+      "p_holm": 1,
+      "sig": ""
+    }
+  ],
+  "footnotes": [],
+  "name": "postHocContainer_facFive",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "contrast_A",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "name": "contrast_B",
+        "title": " ",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "estimate",
+        "title": "Difference",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciLower",
+        "overTitle": "95% CI",
+        "title": "Lower",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "ciUpper",
+        "overTitle": "95% CI",
+        "title": "Upper",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_hochberg",
+        "title": "p<sub>Hochberg<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_bonferroni",
+        "title": "p<sub>Bonf<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p_holm",
+        "title": "p<sub>Holm<\/sub>",
+        "type": "pvalue"
+      },
+      {
+        "name": "sig",
+        "title": " ",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Post Hoc Comparisons - facFive"
+}

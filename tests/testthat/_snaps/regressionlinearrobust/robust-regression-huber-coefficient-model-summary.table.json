@@ -1,0 +1,41 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "converged": "✓",
+      "nDownweight": 23,
+      "nObs": 100,
+      "scale": 0.7969408537770741
+    }
+  ],
+  "footnotes": [],
+  "name": "modelSummaryTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "nObs",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "scale",
+        "title": "Residual Scale",
+        "type": "number"
+      },
+      {
+        "name": "nDownweight",
+        "title": "Downweighted Obs.",
+        "type": "integer"
+      },
+      {
+        "name": "converged",
+        "title": "Converged",
+        "type": "string"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Model Summary"
+}

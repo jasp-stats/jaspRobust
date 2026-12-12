@@ -1,0 +1,69 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Wilcox, R. (2012). Introduction to Robust Estimation and Hypothesis Testing (3rd ed.). Elsevier."
+  ],
+  "data": [
+    {
+      "df1": 2,
+      "df2": 24.88968874745543,
+      "effsize": 0.549121012084309,
+      "p": 0.009622541758557701,
+      "test": 5.628616838934206
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Heteroscedastic one-way ANOVA for trimmed means (20% trimming)."
+    },
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "ξ denotes the explanatory measure of effect size."
+    }
+  ],
+  "name": "anovaRobustTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Statistic",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df1",
+        "title": "df1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df2",
+        "title": "df2",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "effsize",
+        "title": "ξ",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust ANOVA"
+}

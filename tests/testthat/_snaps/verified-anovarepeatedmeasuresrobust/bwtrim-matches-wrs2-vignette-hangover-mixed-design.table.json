@@ -1,0 +1,75 @@
+{
+  "casesAcrossColumns": false,
+  "citation": [
+    "Wilcox, R. (2012). Introduction to Robust Estimation and Hypothesis Testing (3rd ed.). Elsevier."
+  ],
+  "data": [
+    {
+      "df1": 1,
+      "df2": 14.484705917079438,
+      "effect": "group",
+      "p": 0.021751154297693143,
+      "test": 6.608673483726178
+    },
+    {
+      "df1": 2,
+      "df2": 15.417298401099021,
+      "effect": "time",
+      "p": 0.029010265867959184,
+      "test": 4.493121550311128
+    },
+    {
+      "df1": 2,
+      "df2": 15.417298401099021,
+      "effect": "group ✻ time",
+      "p": 0.57899539851255,
+      "test": 0.566295774040395
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Trimmed means (20% trimming)."
+    }
+  ],
+  "name": "rmRobustTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "name": "effect",
+        "title": "Effect",
+        "type": "string"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "test",
+        "title": "Test Statistic",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df1",
+        "title": "df1",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "df2",
+        "title": "df2",
+        "type": "number"
+      },
+      {
+        "format": "dp:3;p:.001",
+        "name": "p",
+        "title": "p",
+        "type": "pvalue"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Robust Repeated Measures ANOVA"
+}

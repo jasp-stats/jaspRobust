@@ -1,0 +1,117 @@
+{
+  "casesAcrossColumns": false,
+  "data": [
+    {
+      "RMfactor": "L1",
+      "facGender": "f",
+      "mad": 0.5828973992247,
+      "mean": -0.43929082723333335,
+      "median": -0.4570769135,
+      "n": 50,
+      "winsorSd": 0.43679204298178226
+    },
+    {
+      "RMfactor": "L2",
+      "facGender": "f",
+      "mad": 1.1298734560743,
+      "mean": 0.035787738400000005,
+      "median": 0.211364676,
+      "n": 50,
+      "winsorSd": 0.716897399551089
+    },
+    {
+      "RMfactor": "L3",
+      "facGender": "f",
+      "mad": 0.9618835008257999,
+      "mean": 0.20407144136666666,
+      "median": 0.1343194775,
+      "n": 50,
+      "winsorSd": 0.6813416003037144
+    },
+    {
+      "RMfactor": "L1",
+      "facGender": "m",
+      "mad": 1.1318691105455998,
+      "mean": -0.035270770933333334,
+      "median": 0.13784930750000002,
+      "n": 50,
+      "winsorSd": 0.6247938531451777
+    },
+    {
+      "RMfactor": "L2",
+      "facGender": "m",
+      "mad": 1.1517189525365998,
+      "mean": -0.01603523036666666,
+      "median": -0.059104014999999996,
+      "n": 50,
+      "winsorSd": 0.6853607464110835
+    },
+    {
+      "RMfactor": "L3",
+      "facGender": "m",
+      "mad": 0.8765182475721,
+      "mean": -0.08623038576666667,
+      "median": -0.11756690249999999,
+      "n": 50,
+      "winsorSd": 0.5895482579345598
+    }
+  ],
+  "footnotes": [
+    {
+      "cols": null,
+      "myOrder": 0,
+      "rows": null,
+      "symbol": "<em>Note.<\/em>",
+      "text": "Trimmed Mean and Winsorized SD use 20% trimming."
+    }
+  ],
+  "name": "descriptivesTable",
+  "overTitle": false,
+  "schema": {
+    "fields": [
+      {
+        "combine": true,
+        "name": "RMfactor",
+        "title": "RMfactor",
+        "type": "string"
+      },
+      {
+        "combine": true,
+        "name": "facGender",
+        "title": "facGender",
+        "type": "string"
+      },
+      {
+        "name": "n",
+        "title": "n",
+        "type": "integer"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mean",
+        "title": "Trimmed Mean",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "median",
+        "title": "Median",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "winsorSd",
+        "title": "Winsorized SD",
+        "type": "number"
+      },
+      {
+        "format": "sf:4;dp:3",
+        "name": "mad",
+        "title": "MAD",
+        "type": "number"
+      }
+    ]
+  },
+  "status": "complete",
+  "title": "Descriptives"
+}
