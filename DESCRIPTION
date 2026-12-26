@@ -1,7 +1,7 @@
 Package: jaspRobust
 Type: Package
 Title: Robust Statistics Module for JASP
-Version: 0.97.0.1
+Version: 0.97.0.2
 Date: 2026-06-09
 Author: Johnny van Doorn, JASP Team
 Website: jasp-stats.org
