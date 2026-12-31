@@ -2,14 +2,17 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRobust 0.97.0.1\n"
 "POT-Creation-Date: 2026-12-26 03:34\n"
-"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
-"Last-Translator: Automatically generated\n"
-"Language-Team: none\n"
+"PO-Revision-Date: 2026-12-31 07:42+0000\n"
+"Last-Translator: Daniel Nylander "
+"<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jasprobust-"
+"r/sv/>\n"
 "Language: sv\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgid "Robust ANCOVA requires a factor with exactly 2 levels, but '%1$s' has %2$d levels."
 msgstr ""
@@ -45,22 +48,22 @@ msgid "Δ Trimmed Mean"
 msgstr ""
 
 msgid "SE"
-msgstr ""
+msgstr "Medelfel"
 
 msgid "Lower"
-msgstr ""
+msgstr "Nedre"
 
 msgid "95%% CI"
-msgstr ""
+msgstr "95 %% KI"
 
 msgid "Upper"
-msgstr ""
+msgstr "Övre"
 
 msgid "Test Statistic"
-msgstr ""
+msgstr "Teststorhet"
 
 msgid "p"
-msgstr ""
+msgstr "p"
 
 msgid "Group 1: %1$s; Group 2: %2$s"
 msgstr ""
@@ -78,10 +81,10 @@ msgid "Robust ANOVA"
 msgstr ""
 
 msgid "df1"
-msgstr ""
+msgstr "fg1"
 
 msgid "df2"
-msgstr ""
+msgstr "fg2"
 
 msgid "ξ"
 msgstr ""
@@ -90,7 +93,7 @@ msgid "Var. Explained"
 msgstr ""
 
 msgid "Effect"
-msgstr ""
+msgstr "Effekt"
 
 msgid "Critical Value"
 msgstr ""
@@ -117,13 +120,13 @@ msgid "Three-way ANOVA for trimmed means (%.0f%% trimming)."
 msgstr ""
 
 msgid "Post Hoc Tests"
-msgstr ""
+msgstr "Post hoc-test"
 
 msgid "Post Hoc Comparisons - %s"
-msgstr ""
+msgstr "Post hoc-jämförelser – %s"
 
 msgid "Difference"
-msgstr ""
+msgstr "Skillnad"
 
 msgid "%.0f%% CI"
 msgstr ""
@@ -138,16 +141,16 @@ msgid "p<sub>Hochberg</sub>"
 msgstr ""
 
 msgid "p<sub>Bonf</sub>"
-msgstr ""
+msgstr "p<sub>Bonf</sub>"
 
 msgid "p<sub>Holm</sub>"
-msgstr ""
+msgstr "p<sub>Holm</sub>"
 
 msgid "Descriptives"
-msgstr ""
+msgstr "Beskrivande statistik"
 
 msgid "Variable"
-msgstr ""
+msgstr "Variabel"
 
 msgid "Robust Effect Sizes"
 msgstr ""
@@ -162,10 +165,10 @@ msgid "Need at least two factor levels to compute pairwise effect sizes."
 msgstr ""
 
 msgid "Descriptives Plots"
-msgstr ""
+msgstr "Diagram för beskrivande statistik"
 
 msgid "Raincloud Plots"
-msgstr ""
+msgstr "Regnmolnsdiagram"
 
 msgid "Error while loading data: %s"
 msgstr ""
@@ -222,19 +225,19 @@ msgid "r"
 msgstr ""
 
 msgid "t"
-msgstr ""
+msgstr "t"
 
 msgid "n"
-msgstr ""
+msgstr "n"
 
 msgid "two-sided"
-msgstr ""
+msgstr "tvåsidig"
 
 msgid "greater"
-msgstr ""
+msgstr "större"
 
 msgid "less"
-msgstr ""
+msgstr "mindre"
 
 msgid "Alternative hypothesis: %s."
 msgstr ""
@@ -255,7 +258,7 @@ msgid "* p < .05, ** p < .01, *** p < .001"
 msgstr ""
 
 msgid "Scatter Plots"
-msgstr ""
+msgstr "Spridningsdiagram"
 
 msgid "%1$s - %2$s"
 msgstr ""
@@ -267,13 +270,13 @@ msgid "Trimmed Mean"
 msgstr ""
 
 msgid "Median"
-msgstr ""
+msgstr "Median"
 
 msgid "Winsorized SD"
 msgstr ""
 
 msgid "MAD"
-msgstr ""
+msgstr "MAD"
 
 msgid "Trimmed Mean shown without trimming because the medians method is selected."
 msgstr ""
@@ -288,16 +291,16 @@ msgid "Robust Regression Coefficients"
 msgstr ""
 
 msgid "Term"
-msgstr ""
+msgstr "Term"
 
 msgid "Estimate"
-msgstr ""
+msgstr "Skattning"
 
 msgid "Std. Error"
-msgstr ""
+msgstr "Medelfel"
 
 msgid "%s%% CI"
-msgstr ""
+msgstr "%s %% intervall"
 
 msgid "Huber M-estimation"
 msgstr ""
@@ -315,7 +318,7 @@ msgid "Method: %s. P-values computed via Wald test."
 msgstr ""
 
 msgid "Model Summary"
-msgstr ""
+msgstr "Modellsammanfattning"
 
 msgid "Residual Scale"
 msgstr ""
@@ -330,10 +333,10 @@ msgid "Residuals vs. Fitted"
 msgstr ""
 
 msgid "Fitted values"
-msgstr ""
+msgstr "Anpassade värden"
 
 msgid "Residuals"
-msgstr ""
+msgstr "Residualer"
 
 msgid "Q-Q Plot of Residuals"
 msgstr ""
@@ -342,7 +345,7 @@ msgid "Robust Weights"
 msgstr ""
 
 msgid "Observation"
-msgstr ""
+msgstr "Observation"
 
 msgid "Weight"
-msgstr ""
+msgstr "Vikt"
