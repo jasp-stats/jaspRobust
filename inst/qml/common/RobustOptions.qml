@@ -27,7 +27,7 @@ Group
 	info: qsTr("Specify the robust estimation method and its parameters. All methods are based on the WRS2 package.") + "\n" +
 		"- " + qsTr("Trimmed Means: Uses a heteroscedastic ANOVA based on trimmed means (Welch-type generalization).") + "\n" +
 		"- " + qsTr("Trimmed Means + Bootstrap: A percentile t-bootstrap version of the trimmed means test.") +
-		(enableMedians ? "\n- " + qsTr("Medians: A heteroscedastic ANOVA based on medians using the Harrell-Davis estimator.") : "")
+		(enableMedians ? "\n- " + qsTr("Medians: A heteroscedastic ANOVA based on sample medians.") : "")
 
 	DropDown
 	{
@@ -54,7 +54,7 @@ Group
 		defaultValue:	0.2
 		min:			0
 		max:			0.5
-		info:			qsTr("The proportion of observations to trim from each tail. Default is 0.2 (20%% trimming).")
+		info:			qsTr("The proportion of observations to trim from each tail. Default is 0.2 (20% trimming).")
 		visible:		robustMethod.value !== "medians"
 	}
 
