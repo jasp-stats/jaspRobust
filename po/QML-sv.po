@@ -11,7 +11,7 @@ msgstr ""
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jasprobust-"
 "qml/sv/>\n"
-"PO-Revision-Date: 2027-01-02 09:10+0000\n"
+"PO-Revision-Date: 2027-01-02 09:16+0000\n"
 "X-Generator: Weblate 2027.1.0.dev0\n"
 
 msgctxt "Description|"
@@ -28,15 +28,15 @@ msgstr "Robusta klassiska analyser"
 
 msgctxt "Description|"
 msgid "Robust ANOVA"
-msgstr ""
+msgstr "Robust ANOVA"
 
 msgctxt "Description|"
 msgid "Robust Repeated Measures ANOVA"
-msgstr ""
+msgstr "Robust ANOVA med upprepade mätningar"
 
 msgctxt "Description|"
 msgid "Robust ANCOVA"
-msgstr ""
+msgstr "Robust ANCOVA"
 
 msgctxt "Description|"
 msgid "Robust Linear Regression"
@@ -73,7 +73,7 @@ msgstr "Utfallsvariabeln och kovariaten är kontinuerliga."
 
 msgctxt "AncovaRobust|"
 msgid "The groups are independent."
-msgstr ""
+msgstr "Grupperna är oberoende."
 
 msgctxt "AncovaRobust|"
 msgid "Dependent Variable"
@@ -81,7 +81,7 @@ msgstr ""
 
 msgctxt "AncovaRobust|"
 msgid "The continuous outcome variable."
-msgstr ""
+msgstr "Den kontinuerliga utfallsvariabeln."
 
 msgctxt "AncovaRobust|"
 msgid "Fixed Factor"
@@ -93,7 +93,7 @@ msgstr "En kategorisk gruppvariabel med exakt två nivåer."
 
 msgctxt "AncovaRobust|"
 msgid "Covariate"
-msgstr ""
+msgstr "Kovariat"
 
 msgctxt "AncovaRobust|"
 msgid "An optional continuous covariate to adjust for."
@@ -101,7 +101,7 @@ msgstr "En valfri kontinuerlig kovariat att justera för."
 
 msgctxt "AncovaRobust|"
 msgid "Additional Statistics"
-msgstr ""
+msgstr "Ytterligare statistik"
 
 msgctxt "AncovaRobust|"
 msgid "Descriptives"
@@ -158,7 +158,7 @@ msgstr ""
 
 msgctxt "AnovaRepeatedMeasuresRobust|"
 msgid "Repeated Measures Cells"
-msgstr ""
+msgstr "Celler för upprepade mätningar"
 
 msgctxt "AnovaRepeatedMeasuresRobust|"
 msgid ""
@@ -288,7 +288,7 @@ msgstr ""
 
 msgctxt "DescriptivePlots|"
 msgid "The independent variables included in the analysis."
-msgstr ""
+msgstr "De oberoende variabler som ingår i analysen."
 
 msgctxt "DescriptivePlots|"
 msgid "Horizontal Axis"
@@ -328,7 +328,7 @@ msgstr ""
 
 msgctxt "DescriptivePlots|"
 msgid "Error bars"
-msgstr ""
+msgstr "Felstaplar"
 
 msgctxt "DescriptivePlots|"
 msgid ""
@@ -346,11 +346,11 @@ msgstr ""
 
 msgctxt "DescriptivePlots|"
 msgid "Normalize error bars"
-msgstr ""
+msgstr "Normalisera felstaplar"
 
 msgctxt "PostHoc|"
 msgid "Post Hoc Tests"
-msgstr ""
+msgstr "Post hoc-test"
 
 msgctxt "PostHoc|"
 msgid ""
@@ -426,7 +426,7 @@ msgstr "Visa konfidensintervallet för skillnaden mellan trimmade medelvärden."
 
 msgctxt "PostHocDisplay|"
 msgid "Flag significant comparisons"
-msgstr ""
+msgstr "Markera signifikanta jämförelser"
 
 msgctxt "PostHocDisplay|"
 msgid "Add asterisks to the table to indicate 3 levels of significance."
@@ -469,7 +469,7 @@ msgstr ""
 
 msgctxt "OutlierComponent|"
 msgid "DFBETAS"
-msgstr ""
+msgstr "DFBETAS"
 
 msgctxt "OutlierComponent|"
 msgid ""
@@ -491,7 +491,7 @@ msgstr ""
 
 msgctxt "OutlierComponent|"
 msgid "Cov ratio"
-msgstr ""
+msgstr "Kovarianskvot"
 
 msgctxt "OutlierComponent|"
 msgid ""
@@ -502,7 +502,7 @@ msgstr ""
 
 msgctxt "OutlierComponent|"
 msgid "Leverage"
-msgstr ""
+msgstr "Hävstångsvärde"
 
 msgctxt "OutlierComponent|"
 msgid ""
@@ -513,16 +513,16 @@ msgstr ""
 
 msgctxt "OutlierComponent|"
 msgid "Mahalanobis"
-msgstr ""
+msgstr "Mahalanobis"
 
 msgctxt "OutlierComponent|"
 msgid ""
 "Measures the distance of cases from the mean(s) of the predictor variable(s)."
-msgstr ""
+msgstr "Mäter observationernas avstånd från prediktorvariablernas medelvärden."
 
 msgctxt "RainCloudPlots|"
 msgid "Raincloud Plots"
-msgstr ""
+msgstr "Regnmolnsdiagram"
 
 msgctxt "RainCloudPlots|"
 msgid "Factors"
@@ -565,7 +565,7 @@ msgstr ""
 
 msgctxt "RainCloudPlots|"
 msgid "Label y-axis"
-msgstr ""
+msgstr "Etikett för y-axeln"
 
 msgctxt "RobustOptions|"
 msgid ""
@@ -619,7 +619,7 @@ msgstr "Medianer"
 
 msgctxt "RobustOptions|"
 msgid "Trimming proportion"
-msgstr ""
+msgstr "Trimningsandel"
 
 msgctxt "RobustOptions|"
 msgid ""
@@ -687,7 +687,7 @@ msgstr "Percentage bend"
 
 msgctxt "CorrelationRobust|"
 msgid "Winsorized"
-msgstr ""
+msgstr "Winsoriserad"
 
 msgctxt "CorrelationRobust|"
 msgid "Trimming proportion"
@@ -716,7 +716,7 @@ msgstr ""
 
 msgctxt "CorrelationRobust|"
 msgid "Flag significant correlations"
-msgstr ""
+msgstr "Markera signifikanta korrelationer"
 
 msgctxt "CorrelationRobust|"
 msgid ""
@@ -780,7 +780,7 @@ msgstr ""
 
 msgctxt "CorrelationRobust|"
 msgid "Scatter plots"
-msgstr ""
+msgstr "Spridningsdiagram"
 
 msgctxt "CorrelationRobust|"
 msgid ""
@@ -835,7 +835,7 @@ msgstr ""
 
 msgctxt "RegressionLinearRobust|"
 msgid "Estimation method"
-msgstr ""
+msgstr "Skattningsmetod"
 
 msgctxt "RegressionLinearRobust|"
 msgid ""
@@ -857,7 +857,7 @@ msgstr "M-skattning (bisquare)"
 
 msgctxt "RegressionLinearRobust|"
 msgid "MM-estimation"
-msgstr ""
+msgstr "MM-skattning"
 
 msgctxt "RegressionLinearRobust|"
 msgid "Statistics"
@@ -929,7 +929,7 @@ msgstr ""
 
 msgctxt "RegressionLinearRobust|"
 msgid "Residuals vs. fitted"
-msgstr ""
+msgstr "Residualer mot anpassade värden"
 
 msgctxt "RegressionLinearRobust|"
 msgid ""
