@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: jaspRobust 0.97.0.1\n"
 "POT-Creation-Date: 2026-12-26 03:34\n"
-"PO-Revision-Date: 2026-12-31 09:20+0000\n"
+"PO-Revision-Date: 2027-01-02 11:38+0000\n"
 "Last-Translator: Daniel Nylander "
 "<yeagersthlm2@users.noreply.hosted.weblate.org>\n"
 "Language-Team: Swedish <https://hosted.weblate.org/projects/jasp/jasprobust-"
@@ -57,13 +57,13 @@ msgid "Lower"
 msgstr "Nedre"
 
 msgid "95%% CI"
-msgstr "95 %% KI"
+msgstr "95%% KI"
 
 msgid "Upper"
 msgstr "Övre"
 
 msgid "Test Statistic"
-msgstr "Teststorhet"
+msgstr "Teststatistika"
 
 msgid "p"
 msgstr "p"
@@ -256,7 +256,7 @@ msgid "n"
 msgstr "n"
 
 msgid "two-sided"
-msgstr "tvåsidig"
+msgstr "tvåsidigt"
 
 msgid "greater"
 msgstr "större"
@@ -286,7 +286,7 @@ msgid "Scatter Plots"
 msgstr "Spridningsdiagram"
 
 msgid "%1$s - %2$s"
-msgstr "%1$s – %2$s"
+msgstr "%1$s - %2$s"
 
 msgid "Plotting failed: %s"
 msgstr "Diagramritningen misslyckades: %s"
@@ -325,7 +325,7 @@ msgid "Estimate"
 msgstr "Skattning"
 
 msgid "Std. Error"
-msgstr "Medelfel"
+msgstr "Standardfel"
 
 msgid "%s%% CI"
 msgstr "%s %% intervall"
