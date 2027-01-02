@@ -54,7 +54,7 @@ Form
 		Group
 		{
 			title: qsTr("Coefficients")
-			CheckBox { name: "coefficientEstimate"; label: qsTr("Estimates"); info: qsTr("Display the estimated regression coefficients with standard errors, Wald t-statistics, and p-values."); checked: true }
+			CheckBox { name: "coefficientEstimate"; label: qsTr("Estimates"); info: qsTr("Display the estimated regression coefficients with standard errors, Wald test statistics, and p-values."); checked: true }
 			CheckBox
 			{
 				name: "coefficientCi"; label: qsTr("Confidence intervals")

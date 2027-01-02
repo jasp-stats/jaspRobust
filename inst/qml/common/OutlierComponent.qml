@@ -58,10 +58,10 @@ Group
 
 		Group
 		{
-			CheckBox { name: "dfbetas"; 		label: qsTr("DFBETAS"); info: qsTr("The difference between a parameter estimated using all cases and estimated when one case is excluded. Indicated in the table when the absolute value of DFBETAS is greater than 1.")		}
-			CheckBox { name: "dffits";   		label: qsTr("DFFITS"); info: qsTr("The difference between the predicted value for a case when the model is estimated including or excluding that case. Indicated in the table when the absolute value of DFFITS is greater than 3 * sqrt(k/(n-k)).")		}
+			CheckBox { name: "dfbetas"; 		label: qsTr("DFBETAS"); info: qsTr("The standardized difference between a parameter estimated using all cases and estimated when one case is excluded. Indicated in the table when the absolute value of DFBETAS is greater than 1.")		}
+			CheckBox { name: "dffits";   		label: qsTr("DFFITS"); info: qsTr("The standardized difference between the predicted value for a case when the model is estimated including or excluding that case. Indicated in the table when the absolute value of DFFITS is greater than 3 * sqrt(k/(n-k)).")		}
 			CheckBox { name: "covarianceRatio"; label: qsTr("Cov ratio"); info: qsTr("The degree to which a case influences the variance of the regression parameters. Indicated in the table when the covariance ratio is greater than 3 * k/(n-k).")	}
-			CheckBox { name: "leverage"; 		label: qsTr("Leverage"); info: qsTr("The influence of the observed value of the outcome variable over the predicted values. Indicated in the table when the leverage is greater than 3 * k/n.")	}
+			CheckBox { name: "leverage"; 		label: qsTr("Leverage"); info: qsTr("The leverage of a case reflects how unusual its predictor values are relative to the other cases. Indicated in the table when the leverage is greater than 3 * k/n.")	}
 			CheckBox { name: "mahalanobis"; 	label: qsTr("Mahalanobis"); info: qsTr("Measures the distance of cases from the mean(s) of the predictor variable(s).")	}
 
 		}
